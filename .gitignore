@@ -4,3 +4,4 @@ env
 _site/
 Gemfile.lock
 .DS_Store
+.ipynb_checkpoints/

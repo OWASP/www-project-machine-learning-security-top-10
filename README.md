@@ -32,6 +32,12 @@ The project has a
 [wiki](https://github.com/OWASP/www-project-machine-learning-security-top-10/wiki)
 which provides information to get help you started on how to contribute.
 
+## Interactive Notebooks
+
+Hands-on, executable tutorials that demonstrate the risks in practice are
+available in the [`notebooks`](./notebooks) directory. The first notebook shows
+an [Input Manipulation Attack against a simple classifier](./notebooks/ML01_2023-Input_Manipulation_Attack.ipynb).
+
 ## Contributors ✨
 
 This project follows the

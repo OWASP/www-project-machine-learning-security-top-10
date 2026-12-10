@@ -77,4 +77,15 @@ address behind a proxy server or encrypt the payload of their network traffic.
 This type of attack can have serious consequences, as it can lead to data theft,
 system compromise, or other forms of damage.
 
+## Interactive Tutorial
+
+A hands-on Jupyter notebook that demonstrates this attack is available in the
+project repository. It trains a simple digit classifier, creates an adversarial
+example with the Fast Gradient Sign Method (FGSM), and shows how the prediction
+changes while the input remains visually similar to the original.
+
+- [Open the ML01 interactive notebook on GitHub](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/notebooks/ML01_2023-Input_Manipulation_Attack.ipynb)
+- [Run the notebook in Google Colab](https://colab.research.google.com/github/OWASP/www-project-machine-learning-security-top-10/blob/master/notebooks/ML01_2023-Input_Manipulation_Attack.ipynb)
+- [View a rendered version with nbviewer](https://nbviewer.org/github/OWASP/www-project-machine-learning-security-top-10/blob/master/notebooks/ML01_2023-Input_Manipulation_Attack.ipynb)
+
 ## References
